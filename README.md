@@ -8,4 +8,4 @@ Final-year Computer Science and AI student at Sussex, graduating June 2027.
 
 **Tools I use:** Python, scikit-learn, TypeScript, Next.js, Java, SQL
 
-nababtehhadi@gmail.com | linkedin.com/in/hadi-nababteh-nbh000- 
+nababtehhadi@gmail.com | linkedin.com/in/hadi-nababteh-nbh000
